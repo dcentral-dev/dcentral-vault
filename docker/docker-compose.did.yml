@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  dcentral-vault:
+    build: ..
+    image: dcentral-vault:latest
+    container_name: dcentral-vault-did
+    ports:
+      - "8080:8080"
+    environment:
+      - LOG_LEVEL=info
+    # Add lab-specific configuration
